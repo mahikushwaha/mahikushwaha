@@ -110,32 +110,74 @@ class Mahi:
 
 ## 🚀 &nbsp;`Featured Projects`
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<a href="https://github.com/mahikushwaha/aadidev-medical-store--1-">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mahikushwaha&repo=aadidev-medical-store--1-&theme=radical&bg_color=000000&border_color=f107a3&title_color=00f5ff&icon_color=f107a3&text_color=ffffff" />
-</a>
-<a href="https://github.com/mahikushwaha/StudyPilot">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mahikushwaha&repo=StudyPilot&theme=radical&bg_color=000000&border_color=7b2ff7&title_color=00f5ff&icon_color=7b2ff7&text_color=ffffff" />
-</a>
-<a href="https://github.com/mahikushwaha/p23-code-generator">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mahikushwaha&repo=p23-code-generator&theme=radical&bg_color=000000&border_color=00f5ff&title_color=f107a3&icon_color=00f5ff&text_color=ffffff" />
-</a>
-<a href="https://github.com/mahikushwaha/Teacher-prompt-library">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=mahikushwaha&repo=Teacher-prompt-library&theme=radical&bg_color=000000&border_color=f107a3&title_color=00f5ff&icon_color=f107a3&text_color=ffffff" />
-</a>
+### 🏥 Aadidev Medical Store
+Live hyperlocal medicine delivery for a licensed pharmacy. Customer app + owner console, live order tracking with ETA, in-app chat, barcode scanning, Rx verification and map-based delivery pricing.
 
-</div>
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&labelColor=000000" />
 
-<br/>
+🟢 **In production** · [📂 Repo](https://github.com/mahikushwaha/aadidev-medical-store--1-)
 
-| | Project | Highlights | Live |
-|:-:|---|---|:-:|
-| 🏥 | **Aadidev Medical Store** | Real-time medicine delivery for a licensed pharmacy · RLS, Realtime, Auth · barcode scan · live ETA tracking · in-app chat · map-based pricing | 🟢 Production |
-| 🎤 | **InterviewIQ** | AI mock interviews · question generation & answer evaluation · Firebase Auth · Razorpay payments | [▶ Open](https://interview-iq-n1iy.onrender.com) |
-| 🧪 | **CodeForge** | 3 LLM candidates ranked by CodeBERT · sandboxed tests · auto-repair · Bandit security scan | [▶ Open](https://codeforge-p23.streamlit.app) |
-| 📚 | **StudyPilot** | LangGraph agent · memory + RAG · syllabus upload · Ambitious-vs-Realistic plans | [▶ Open](https://studypilot-0x6h.onrender.com) |
-| 📰 | **AI News Curator** | Recommendations · sentiment analysis · summarization · voice + chatbot | — |
+</td>
+<td width="50%" valign="top">
+
+### 🎤 InterviewIQ
+AI-powered mock interview platform. AI question generation and answer evaluation, secure login and Razorpay credit purchases.
+
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/OpenRouter-ff6a00?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Razorpay-0C2451?style=flat-square&labelColor=000000" />
+
+[▶ Live Demo](https://interview-iq-n1iy.onrender.com)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 CodeForge
+LLM code generator with a test runner. 3 candidates ranked with CodeBERT, sandbox-tested against hidden tests, auto-repaired once, Bandit security scan.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Groq-f55036?style=flat-square&labelColor=000000" />
+
+[▶ Live Demo](https://codeforge-p23.streamlit.app) · [📂 Repo](https://github.com/mahikushwaha/p23-code-generator)
+
+</td>
+<td width="50%" valign="top">
+
+### 📚 StudyPilot
+Study schedule optimizer. A LangGraph agent picks tools while Python does the math; memory, RAG, syllabus upload and Ambitious-vs-Realistic plans.
+
+<img src="https://img.shields.io/badge/Flask-000000?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/LangGraph-f107a3?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Postgres%20(Neon)-4169E1?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/RAG-7b2ff7?style=flat-square&labelColor=000000" />
+
+[▶ Live Demo](https://studypilot-0x6h.onrender.com) · [📂 Repo](https://github.com/mahikushwaha/StudyPilot)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Teacher Prompt Library
+AI-assisted prompt library for teachers. Generate lesson plans, quizzes and reports through a simple web portal.
+
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/AI%20Prompts-7b2ff7?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Web%20Portal-00f5ff?style=flat-square&labelColor=000000" />
+
+[📂 Repo](https://github.com/mahikushwaha/Teacher-prompt-library)
+
+</td>
+<td width="50%" valign="top">
+
+### 📰 Personalized AI News Curator
+AI news feed with recommendations, real-time API aggregation, sentiment analysis, summarization, voice and chatbot features.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/NLP-00f5ff?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/NewsAPI-f107a3?style=flat-square&labelColor=000000" /> <img src="https://img.shields.io/badge/Sentiment%20Analysis-7b2ff7?style=flat-square&labelColor=000000" />
+
+🛠️ Built May 2025 – Jul 2026
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:f107a3,50:7b2ff7,100:00f5ff&height=3" width="100%"/>
 
@@ -143,23 +185,22 @@ class Mahi:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=mahikushwaha&show_icons=true&hide_border=false&bg_color=000000&border_color=7b2ff7&title_color=f107a3&icon_color=00f5ff&text_color=ffffff&text_bold=true&count_private=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahikushwaha&layout=compact&langs_count=8&bg_color=000000&border_color=f107a3&title_color=00f5ff&text_color=ffffff" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=mahikushwaha&background=000000&border=7b2ff7&ring=f107a3&fire=ff6a00&currStreakNum=00f5ff&currStreakLabel=f107a3&sideNums=ffffff&sideLabels=00f5ff&dates=aaaaaa" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mahikushwaha&bg_color=000000&color=f107a3&line=7b2ff7&point=00f5ff&area=true&area_color=7b2ff7&hide_border=true&title_color=00f5ff" />
+<a href="https://github.com/mahikushwaha">
+  <img src="https://ghchart.rshah.org/7b2ff7/mahikushwaha" alt="Contribution graph" width="90%" />
+</a>
 
-</div>
+<br/><br/>
 
-### 🐍 Contribution Snake
+<img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&logo=html5&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white&labelColor=000000" />
+<img src="https://img.shields.io/badge/Batchfile-C1F12E?style=for-the-badge&logoColor=black&labelColor=000000" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black&labelColor=000000" />
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/mahikushwaha/mahikushwaha/output/github-snake-dark.svg" alt="snake" width="100%" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:f107a3&height=3" width="100%"/>
@@ -169,7 +210,7 @@ class Mahi:
 <div align="center">
 
 <a href="https://leetcode.com/u/mahikushwaha_15/">
-  <img src="https://leetcard.jacoblin.cool/mahikushwaha_15?theme=dark&font=Karma&ext=heatmap&border=2&radius=20" width="650" />
+  <img src="https://img.shields.io/badge/LeetCode-mahikushwaha__15-ffa116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=000000" />
 </a>
 
 <br/><br/>
@@ -191,17 +232,11 @@ class Mahi:
 + Smart India Hackathon (Internal) 2024 & 2025           |  Certificate of Appreciation
 ```
 
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=mahikushwaha&theme=onedark&no-frame=true&no-bg=true&margin-w=12&column=7" />
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:f107a3&height=3" width="100%"/>
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical&border=true" />
+**✨ Thanks for stopping by — let's build something great together! ✨**
 
 </div>
 

@@ -20,10 +20,6 @@
 
 ## 👩‍💻 &nbsp;`About Me`
 
-<table>
-<tr>
-<td width="55%">
-
 ```python
 class Mahi:
     def __init__(self):
@@ -44,22 +40,36 @@ class Mahi:
         return "Prototype → Production 🚀"
 ```
 
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="25%" valign="top">
+<h3>🚀</h3>
+<b>Prototype → Production</b>
+<br/><sub>Databases, APIs, AI features and UIs, shipped end to end</sub>
 </td>
-<td width="45%">
-
-🔥 &nbsp;Take ideas from **prototype to deployment**
-<br/><br/>
-🧠 &nbsp;**NLP & fake-news detection** intern @ Media Vidya
-<br/><br/>
-☁️ &nbsp;**ML on AWS SageMaker** (AICTE–AWS)
-<br/><br/>
-🏥 &nbsp;Shipped a **live app** used by real customers
-<br/><br/>
-🐞 &nbsp;I trace bugs to their **root cause**
-
+<td align="center" width="25%" valign="top">
+<h3>🧠</h3>
+<b>NLP Intern</b>
+<br/><sub>Fake-news detection &amp; summarization at Media Vidya</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h3>☁️</h3>
+<b>ML on AWS</b>
+<br/><sub>SageMaker model development with AICTE–AWS</sub>
+</td>
+<td align="center" width="25%" valign="top">
+<h3>🏥</h3>
+<b>Live App</b>
+<br/><sub>Aadidev Medical Store, used by real customers</sub>
 </td>
 </tr>
 </table>
+
+<img src="https://img.shields.io/badge/🐞%20I%20trace%20bugs%20to%20their%20root%20cause-f107a3?style=for-the-badge&labelColor=000000" />
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00f5ff,50:7b2ff7,100:f107a3&height=3" width="100%"/>
 

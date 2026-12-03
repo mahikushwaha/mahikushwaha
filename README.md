@@ -12,7 +12,6 @@
 ![Profile Views](https://komarev.com/ghpvc/?username=mahikushwaha&label=PROFILE%20VIEWS&color=f107a3&style=for-the-badge&labelColor=000000)
 <a href="https://github.com/mahikushwaha?tab=followers"><img src="https://img.shields.io/github/followers/mahikushwaha?style=for-the-badge&logo=github&color=7b2ff7&labelColor=000000" /></a>
 <a href="https://github.com/mahikushwaha?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC%20REPOS-7-00f5ff?style=for-the-badge&logo=github&labelColor=000000" /></a>
-<a href="https://leetcode.com/u/mahikushwaha_15/"><img src="https://img.shields.io/badge/LEETCODE%20STREAK-40%20DAYS-ffa116?style=for-the-badge&logo=leetcode&labelColor=000000" /></a>
 <a href="https://www.linkedin.com/in/mahi-kushwaha-a186332a1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&labelColor=000000" /></a>
 
 </div>

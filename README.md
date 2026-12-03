@@ -10,9 +10,10 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=mahikushwaha&label=PROFILE%20VIEWS&color=f107a3&style=for-the-badge&labelColor=000000)
-![Followers](https://img.shields.io/github/followers/mahikushwaha?style=for-the-badge&logo=github&color=7b2ff7&labelColor=000000)
-![Repos](https://img.shields.io/badge/PUBLIC%20REPOS-7-00f5ff?style=for-the-badge&logo=github&labelColor=000000)
-![LeetCode](https://img.shields.io/badge/LEETCODE%20STREAK-40%20DAYS-ffa116?style=for-the-badge&logo=leetcode&labelColor=000000)
+<a href="https://github.com/mahikushwaha?tab=followers"><img src="https://img.shields.io/github/followers/mahikushwaha?style=for-the-badge&logo=github&color=7b2ff7&labelColor=000000" /></a>
+<a href="https://github.com/mahikushwaha?tab=repositories"><img src="https://img.shields.io/badge/PUBLIC%20REPOS-7-00f5ff?style=for-the-badge&logo=github&labelColor=000000" /></a>
+<a href="https://leetcode.com/u/mahikushwaha_15/"><img src="https://img.shields.io/badge/LEETCODE%20STREAK-40%20DAYS-ffa116?style=for-the-badge&logo=leetcode&labelColor=000000" /></a>
+<a href="https://www.linkedin.com/in/mahi-kushwaha-a186332a1/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&labelColor=000000" /></a>
 
 </div>
 
@@ -66,7 +67,7 @@ class Mahi:
 ## 🔗 &nbsp;`Connect With Me`
 
 <p align="center">
-  <a href="https://linkedin.com/in/mahi-kushwaha-a186332a1"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" /></a>
+  <a href="https://www.linkedin.com/in/mahi-kushwaha-a186332a1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000000" /></a>
   <a href="mailto:kushwahamahi24@gmail.com"><img src="https://img.shields.io/badge/Gmail-Email%20Me-ff2e63?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000000" /></a>
   <a href="https://leetcode.com/u/mahikushwaha_15/"><img src="https://img.shields.io/badge/LeetCode-Follow-ffa116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=000000" /></a>
   <a href="https://github.com/mahikushwaha"><img src="https://img.shields.io/badge/GitHub-Follow-7b2ff7?style=for-the-badge&logo=github&logoColor=white&labelColor=000000" /></a>
